@@ -1,6 +1,7 @@
 这里再强调一下，自定义View控件的状态被保存需要满足两个条件：
 
 1，View有唯一的ID；
+
 2，View的初始化时要调用setSaveEnabled(true) ；
 
 简单看一下View状态保存和读取的调用过程：
