@@ -1,7 +1,8 @@
 这里再强调一下，自定义View控件的状态被保存需要满足两个条件：
 
-View有唯一的ID；
-View的初始化时要调用setSaveEnabled(true) ；
+1，View有唯一的ID；
+2，View的初始化时要调用setSaveEnabled(true) ；
+
 简单看一下View状态保存和读取的调用过程：
 ![](http://upload-images.jianshu.io/upload_images/1685558-a3eb9f89e8995ebf.png?imageMogr2/auto-orient/strip%7CimageView2/2)
 
